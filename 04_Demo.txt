@@ -1,0 +1,14 @@
+Software Engineering — TSIS #01
+Student: Kairat Daniyarbekov
+Release candidate: tsis-01-rc6
+Local Git commit: 1b2bdb04d7818b15022e44ecc6d891674c519369
+Public InfinityFree HTTPS URL: https://24b031729.freedev.app/
+Launch date: 6 December 2026 (Almaty).
+Updated hosted verification: four Interests locales with four descriptions each; English → German navigation; German gallery Next, Right Arrow and Previous.
+Local entry point: site/index.html (English); site/ru/index.html, site/kk/index.html and site/de/index.html.
+There are seven separate pages per locale (28 total).
+Serve locally: python3 -m http.server 8000 --directory site
+Credentials: none; authentication is not implemented.
+Known limitations: no recorded independent peer test or second browser engine;
+teacher checkpoint sign-offs and student language review were not supplied.
+Do not treat the local screenshot or preview URL as launch evidence.
