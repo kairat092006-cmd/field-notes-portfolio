@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" fill="none" stroke="#ded7f7" stroke-opacity=".23"/></pattern>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-37)"><path d="M0 0v7" stroke="#d9cbfc" stroke-width=".7" opacity=".51"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#7760cd"/><stop offset="1" stop-color="#4c369f"/></radialGradient>
+</defs>
+<rect width="560" height="350" fill="url(#glow)"/>
+<path d="M0 0h560v350H0z" fill="url(#grid)"/>
+<g fill="none" stroke="#ddd1fc" opacity=".54">
+  <path d="M43 70v-22h22m430 0h22v22M43 281v22h22m430 0h22v-22"/>
+  <path d="M73 260 480 86M78 84 482 262M280 43v268" stroke-dasharray="5 7"/>
+  <circle cx="281" cy="174" r="117" stroke-dasharray="5 7"/>
+  <ellipse cx="281" cy="175" rx="170" ry="74" transform="rotate(-14 281 175)"/>
+  <path d="M81 175h402M83 178v-7m401 7v-7"/>
+</g>
+<g stroke="#f5edff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+  <path d="m134 220 145-70 145 70-145 78z" fill="#493492"/>
+  <path d="m134 220 145 78 145-78v14l-145 78-145-78Z" fill="url(#hatch)"/>
+  <path d="M279 298v14" fill="none"/>
+  <path d="m169 167 110-55 110 55-110 60z" fill="#7e66d3" opacity=".94"/>
+  <path d="m169 167 110 60 110-60v30l-110 58-110-58Z" fill="#5239b6"/>
+  <path d="M279 227v28" fill="none"/>
+  <path d="m228 169 51-94 54 95-54 28z" fill="#a698e1"/>
+  <path d="m279 75 54 95-54 28z" fill="#6745ca"/>
+  <path d="m228 169 51 29 54-28" fill="none"/>
+  <path d="M279 75v123" fill="none"/>
+</g>
+<g fill="#f3ecff" stroke="#f3ecff" stroke-linecap="round">
+  <circle cx="279" cy="74" r="4"/><circle cx="425" cy="219" r="4"/><circle cx="132" cy="219" r="4"/>
+  <path d="M313 70h56l23-20m1 0h19M417 256h40l22 18m1 0h22M116 128h38l24 13" fill="none"/>
+  <path d="M112 124v8m-4-4h8m359-5v15m-7.5-7.5h15m-329 140v12m-6-6h12" fill="none"/>
+</g>
+</svg>
