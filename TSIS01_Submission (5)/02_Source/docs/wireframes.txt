@@ -1,0 +1,15 @@
+SITEMAP
+  / EN | /ru/ RU | /kk/ KK | /de/ DE
+  Each locale has 7 separate pages: home, education, learning, interests, projects, future, contact.
+
+DESKTOP                         MOBILE
+  +------------------------+      +----------------+
+  | Wordmark   EN RU KK DE   |      | Name  EN RU KK DE|
+  | Section navigation     |      | Navigation     |
+  | Intro     | Sketch     |      | Intro          |
+  | Page heading / intro   |      | Sketch         |
+  | Main content + notes   |      | Page heading   |
+  | Previous / next page   |      | Main content   |
+  | Footer / privacy       |      | Notes + paging |
+  +------------------------+      | Footer/privacy |
+                                  +----------------+

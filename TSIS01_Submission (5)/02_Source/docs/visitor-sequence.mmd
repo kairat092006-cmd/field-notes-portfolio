@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant H as Static host
+    V->>B: Open portfolio and select Projects
+    B->>H: GET the current locale's projects.html
+    H-->>B: Localized HTML, CSS and shared assets
+    V->>B: Select another language
+    B->>H: GET the same section at the other locale path
+    H-->>B: Localized page and metadata
+    opt Browser and motion settings allow animation
+        B->>B: Slide to the new document
+    end
+    B-->>V: Render project page in the selected language

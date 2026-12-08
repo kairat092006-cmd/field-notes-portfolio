@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "en/home/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/home/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/home/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/home/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/home/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/home/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/home/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/home/08",
+    "status": "PASS",
+    "detail": "All assets local; total 16,599 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/home/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/home/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/education/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/education/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/education/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/education/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/education/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/education/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/education/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/education/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,537 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/education/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/education/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/learning/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/learning/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/learning/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/learning/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/learning/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/learning/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/learning/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/learning/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,806 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/learning/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/learning/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/interests/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/interests/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/interests/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/interests/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/interests/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/interests/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/interests/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/interests/08",
+    "status": "PASS",
+    "detail": "All assets local; total 491,599 bytes (limit 550,000)."
+  },
+  {
+    "id": "en/interests/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/interests/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/interests/13",
+    "status": "PASS",
+    "detail": "All four drawings have substantial, distinct close readings."
+  },
+  {
+    "id": "en/interests/11",
+    "status": "PASS",
+    "detail": "Four independently labeled, lazy-loaded gallery images."
+  },
+  {
+    "id": "en/interests/12",
+    "status": "PASS",
+    "detail": "Both gallery buttons have translated accessible labels."
+  },
+  {
+    "id": "en/projects/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/projects/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/projects/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/projects/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/projects/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/projects/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/projects/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/projects/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,073 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/projects/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/projects/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/future/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/future/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/future/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/future/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/future/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/future/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/future/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/future/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,549 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/future/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/future/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "en/contact/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "en/contact/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "en/contact/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "en/contact/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "en/contact/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "en/contact/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "en/contact/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "en/contact/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,407 bytes (limit 150,000)."
+  },
+  {
+    "id": "en/contact/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "en/contact/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/home/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/home/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/home/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/home/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/home/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/home/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/home/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/home/08",
+    "status": "PASS",
+    "detail": "All assets local; total 17,455 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/home/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/home/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/education/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/education/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/education/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/education/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/education/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/education/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/education/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/education/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,466 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/education/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/education/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/learning/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/learning/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/learning/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/learning/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/learning/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/learning/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/learning/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/learning/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,805 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/learning/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/learning/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/interests/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/interests/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/interests/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/interests/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/interests/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/interests/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/interests/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/interests/08",
+    "status": "PASS",
+    "detail": "All assets local; total 493,677 bytes (limit 550,000)."
+  },
+  {
+    "id": "ru/interests/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/interests/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/interests/13",
+    "status": "PASS",
+    "detail": "All four drawings have substantial, distinct close readings."
+  },
+  {
+    "id": "ru/interests/11",
+    "status": "PASS",
+    "detail": "Four independently labeled, lazy-loaded gallery images."
+  },
+  {
+    "id": "ru/interests/12",
+    "status": "PASS",
+    "detail": "Both gallery buttons have translated accessible labels."
+  },
+  {
+    "id": "ru/projects/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/projects/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/projects/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/projects/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/projects/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/projects/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/projects/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/projects/08",
+    "status": "PASS",
+    "detail": "All assets local; total 16,215 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/projects/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/projects/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/future/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/future/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/future/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/future/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/future/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/future/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/future/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/future/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,555 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/future/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/future/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "ru/contact/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "ru/contact/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "ru/contact/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "ru/contact/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "ru/contact/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "ru/contact/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "ru/contact/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "ru/contact/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,128 bytes (limit 150,000)."
+  },
+  {
+    "id": "ru/contact/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "ru/contact/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/home/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/home/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/home/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/home/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/home/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/home/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/home/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/home/08",
+    "status": "PASS",
+    "detail": "All assets local; total 17,394 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/home/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/home/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/education/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/education/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/education/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/education/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/education/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/education/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/education/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/education/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,480 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/education/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/education/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/learning/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/learning/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/learning/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/learning/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/learning/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/learning/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/learning/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/learning/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,795 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/learning/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/learning/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/interests/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/interests/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/interests/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/interests/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/interests/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/interests/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/interests/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/interests/08",
+    "status": "PASS",
+    "detail": "All assets local; total 493,363 bytes (limit 550,000)."
+  },
+  {
+    "id": "kk/interests/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/interests/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/interests/13",
+    "status": "PASS",
+    "detail": "All four drawings have substantial, distinct close readings."
+  },
+  {
+    "id": "kk/interests/11",
+    "status": "PASS",
+    "detail": "Four independently labeled, lazy-loaded gallery images."
+  },
+  {
+    "id": "kk/interests/12",
+    "status": "PASS",
+    "detail": "Both gallery buttons have translated accessible labels."
+  },
+  {
+    "id": "kk/projects/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/projects/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/projects/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/projects/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/projects/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/projects/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/projects/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/projects/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,962 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/projects/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/projects/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/future/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/future/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/future/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/future/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/future/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/future/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/future/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/future/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,463 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/future/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/future/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "kk/contact/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "kk/contact/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "kk/contact/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "kk/contact/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "kk/contact/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "kk/contact/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "kk/contact/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "kk/contact/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,041 bytes (limit 150,000)."
+  },
+  {
+    "id": "kk/contact/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "kk/contact/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/home/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/home/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/home/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/home/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/home/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/home/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/home/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/home/08",
+    "status": "PASS",
+    "detail": "All assets local; total 16,662 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/home/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/home/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/education/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/education/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/education/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/education/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/education/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/education/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/education/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/education/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,625 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/education/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/education/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/learning/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/learning/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/learning/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/learning/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/learning/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/learning/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/learning/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/learning/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,802 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/learning/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/learning/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/interests/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/interests/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/interests/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/interests/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/interests/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/interests/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/interests/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/interests/08",
+    "status": "PASS",
+    "detail": "All assets local; total 492,217 bytes (limit 550,000)."
+  },
+  {
+    "id": "de/interests/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/interests/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/interests/13",
+    "status": "PASS",
+    "detail": "All four drawings have substantial, distinct close readings."
+  },
+  {
+    "id": "de/interests/11",
+    "status": "PASS",
+    "detail": "Four independently labeled, lazy-loaded gallery images."
+  },
+  {
+    "id": "de/interests/12",
+    "status": "PASS",
+    "detail": "Both gallery buttons have translated accessible labels."
+  },
+  {
+    "id": "de/projects/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/projects/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/projects/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/projects/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/projects/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/projects/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/projects/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/projects/08",
+    "status": "PASS",
+    "detail": "All assets local; total 15,182 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/projects/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/projects/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/future/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/future/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/future/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/future/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/future/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/future/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/future/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/future/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,654 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/future/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/future/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "de/contact/01",
+    "status": "PASS",
+    "detail": "Correct language and UTF-8."
+  },
+  {
+    "id": "de/contact/02",
+    "status": "PASS",
+    "detail": "Title and description present."
+  },
+  {
+    "id": "de/contact/03",
+    "status": "PASS",
+    "detail": "Stable page section and unique anchors."
+  },
+  {
+    "id": "de/contact/04",
+    "status": "PASS",
+    "detail": "One main, one H1, navigation landmarks, and image alts."
+  },
+  {
+    "id": "de/contact/05",
+    "status": "PASS",
+    "detail": "All internal destinations resolve."
+  },
+  {
+    "id": "de/contact/06",
+    "status": "PASS",
+    "detail": "All locale links and hreflang alternates go to the equivalent page."
+  },
+  {
+    "id": "de/contact/07",
+    "status": "PASS",
+    "detail": "Native page nav includes every section and two accurate current-page markers."
+  },
+  {
+    "id": "de/contact/08",
+    "status": "PASS",
+    "detail": "All assets local; total 14,529 bytes (limit 150,000)."
+  },
+  {
+    "id": "de/contact/09",
+    "status": "PASS",
+    "detail": "No form/input/frame. Contact has approved profile route only."
+  },
+  {
+    "id": "de/contact/10",
+    "status": "PASS",
+    "detail": "Two translated reading notes on this page."
+  },
+  {
+    "id": "global/01",
+    "status": "PASS",
+    "detail": "Distinct titles and descriptions for all 28 documents."
+  },
+  {
+    "id": "global/02",
+    "status": "PASS",
+    "detail": "No student-ID, email or key-pattern match in shipped text."
+  },
+  {
+    "id": "global/03",
+    "status": "PASS",
+    "detail": "No storage, cookies or HTTP calls in shipped JS."
+  },
+  {
+    "id": "global/04",
+    "status": "PASS",
+    "detail": "Cross-document and fallback slide CSS with reduced-motion handling."
+  }
+]

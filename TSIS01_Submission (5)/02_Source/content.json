@@ -1,0 +1,810 @@
+{
+  "en": {
+    "name": "Kairat Daniyarbekov",
+    "brand": "FIELD NOTES",
+    "edition": "PORTFOLIO / 01",
+    "description": "The personal portfolio of Kairat Daniyarbekov, a KBTU student in Almaty interested in software testing and drawing.",
+    "skip": "Skip to content",
+    "navLabel": "Page sections",
+    "languages": "Website language",
+    "nav": [
+      "Home",
+      "Education",
+      "Learning",
+      "Interests",
+      "Projects",
+      "What's next",
+      "Contact"
+    ],
+    "kicker": "PERSONAL PORTFOLIO · ALMATY",
+    "first": "Kairat",
+    "last": "Daniyarbekov",
+    "intro": "I study at KBTU, draw from imagination and like finding the edge cases that make software better.",
+    "cta": "See the projects",
+    "artLabel": "FIG. 01 / STRUCTURE STUDY",
+    "artAlt": "Abstract line sketch of layered geometric forms on a violet grid.",
+    "artNote": "Start with a sketch. Test the details.",
+    "sectionKickers": [
+      "THE STARTING POINT",
+      "WHAT I PRACTICE",
+      "AWAY FROM THE SCREEN",
+      "SELECTED STUDENT WORK",
+      "THE NEXT PAGE",
+      "SAY HELLO"
+    ],
+    "titles": [
+      "Education",
+      "Learning notes",
+      "Outside class",
+      "Projects",
+      "What I want to learn next",
+      "Contact"
+    ],
+    "schoolName": "Kazakh-British Technical University",
+    "schoolNote": "I study at KBTU in Almaty. My coursework connects software engineering, programming and information systems.",
+    "educationDetails": [
+      [
+        "KBTU school",
+        "School of Information Technology and Engineering"
+      ],
+      [
+        "Major",
+        "Information Systems"
+      ],
+      [
+        "Previous school",
+        "Prestige Private School"
+      ]
+    ],
+    "educationOmitted": "Not listed publicly.",
+    "learning": [
+      [
+        "Python",
+        "Programming fundamentals and object-oriented exercises."
+      ],
+      [
+        "Databases & SQL",
+        "Designing relational tables and writing queries that answer specific questions."
+      ],
+      [
+        "Software engineering",
+        "Writing acceptance criteria, testing boundary cases and reviewing changes."
+      ]
+    ],
+    "interests": [
+      [
+        "Drawing",
+        "I learned to draw on my own. I like starting with an idea and figuring out the shapes as I go."
+      ],
+      [
+        "Sports",
+        "I stay active and have trained in boxing. I like the discipline of working on one small improvement at a time."
+      ]
+    ],
+    "projects": [
+      [
+        "Family Budget Tracker",
+        "TESTING · ANALYTICS · INTEGRATION",
+        "My role on the team focused on testing, analytics and integration. One example: checking that an invalid amount is rejected instead of becoming a bad expense record."
+      ],
+      [
+        "Smart Campus Room Checker",
+        "PEER CODE REVIEW",
+        "I flagged a hardcoded booking limit in a code review. The maintainer changed the code to use a shared constant and reported 91 passing tests after the fix."
+      ]
+    ],
+    "future": "I want to get better at testing software and designing interfaces that make the next step obvious. My next experiment is to take one small student project and improve it based on how another person actually uses it.",
+    "contactText": "For coursework and project collaboration, you can find my public profile on GitHub.",
+    "contactCta": "Open GitHub profile",
+    "privacy": "Privacy: this portfolio has no contact form, analytics or tracking code. GitHub is an external site with its own policies.",
+    "back": "Back to top",
+    "studentArtKicker": "From my sketchbook",
+    "studentArtTitle": "An illustration by Kairat",
+    "details": {
+      "home": [
+        [
+          "About this site",
+          "This is a small portfolio, not a full résumé. It brings together examples from my Information Systems studies and an original drawing. Start with Projects for the technical work, or Interests to see what I make away from class."
+        ],
+        [
+          "How to explore",
+          "Each section has its own page. You can change the language on any page without starting over."
+        ]
+      ],
+      "education": [
+        [
+          "What I study",
+          "Information Systems sits between software and the people who use it. My coursework gives me practice with both sides: understanding what a system should do, then thinking about its data, rules, and interface."
+        ],
+        [
+          "My education",
+          "I attended Prestige Private School before joining KBTU. At university I study in the School of Information Technology and Engineering, in the Information Systems program."
+        ]
+      ],
+      "learning": [
+        [
+          "Python and testing",
+          "In programming exercises I practice separating rules from the interface. A small function is often easier to understand and test than the same rule hidden in a long screen or script. I use examples around the boundary as well as ordinary inputs."
+        ],
+        [
+          "SQL and requirements",
+          "When I design a database, I start by deciding what each table represents. Keys and validation rules help keep records consistent. In software engineering, I turn statements such as “the form rejects an invalid amount” into something I can check with a clear expected result."
+        ]
+      ],
+      "interests": [
+        [
+          "Drawing from imagination",
+          "I learned to draw on my own and often start with a shape rather than a finished plan. The four drawings in the gallery show how changing the colors and shapes around a face can change the way it reads."
+        ],
+        [
+          "Sport and boxing",
+          "I have trained in boxing and still enjoy staying active. I like practice where I can return to a basic movement and see exactly what improved. That same kind of attention helps when I revisit a drawing or a piece of code."
+        ]
+      ],
+      "projects": [
+        [
+          "A test case from the budget tracker",
+          "One situation I focused on was an expense with an invalid amount. The expected behavior was a clear error and no saved transaction. It is useful to check both: a warning alone is not enough if the incorrect record still changes the budget."
+        ],
+        [
+          "A change from peer review",
+          "In Smart Campus I noticed that the feedback logic repeated the booking limit instead of taking it from the shared rules. I raised this in the review. The maintainer made the change and reported 91 passing tests; that is the team’s suite result, not a count of tests I wrote."
+        ]
+      ],
+      "future": [
+        [
+          "What I want to practice next",
+          "I want to get more comfortable following a feature from the requirement to the data, tests, and interface. I would start with one small feature and write down what should happen when the input is correct, missing, or just outside the allowed range."
+        ],
+        [
+          "How I would improve this site",
+          "I would ask another person to find a project on a phone and change the language without leaving that page. I would listen for where the labels are confusing before adding more effects."
+        ]
+      ],
+      "contact": [
+        [
+          "What to connect about",
+          "GitHub is the place to see my public coursework and code review activity. This site does not ask for personal information or accept messages directly. Please avoid putting private information into public issues or comments."
+        ],
+        [
+          "Privacy on this site",
+          "The portfolio itself has no account, contact form, analytics, or stored preferences. If you follow an external link, that service has its own privacy rules."
+        ]
+      ]
+    },
+    "artPrevious": "Previous drawing",
+    "artNext": "Next drawing",
+    "studentArtWorks": [
+      [
+        "Insect-like figure",
+        "An imaginary creature on a yellow background.",
+        "Insect-like creature with a humanlike face on yellow.",
+        "The dark legs spread outward almost symmetrically, but the loose edges keep the figure from looking mechanical. The quiet expression is the detail that makes the silhouette feel strange: what looks like an insect at first glance starts to look back at the viewer."
+      ],
+      [
+        "Figure in red",
+        "A pale face and dark red shapes against black.",
+        "Surreal pale face above a red body with angular arms on black.",
+        "The bright forehead sits in a large area of black, with very little to compete for attention. Lower down, the red folds are much less clearly defined. The contrast makes the expression feel fixed while the shape underneath seems to shift."
+      ],
+      [
+        "Winged figure",
+        "Gold highlights and layered feathers on white.",
+        "One-eyed winged figure with a golden ring and dark feathers on white.",
+        "The right wing reaches out while the long feathers pull the eye down. The white around the figure leaves both directions open. Warm gold near the eye and cooler, darker feathers give the upper and lower parts very different weight."
+      ],
+      [
+        "Neon portrait",
+        "Bright bands of color cut through a face against black.",
+        "Dark-haired figure with a pale face split by turquoise, violet, orange and green.",
+        "The pale cheeks and dark hair still read as a portrait, even where color interrupts the face. Above the head the colors spread into irregular shapes; below the chin they narrow into a bright strip. The green on the shoulder echoes the glow in the middle."
+      ]
+    ]
+  },
+  "ru": {
+    "name": "Кайрат Даниярбеков",
+    "brand": "ПОЛЕВЫЕ ЗАМЕТКИ",
+    "edition": "ПОРТФОЛИО / 01",
+    "description": "Личное портфолио Кайрата Даниярбекова, студента КБТУ в Алматы, который интересуется тестированием и рисованием.",
+    "skip": "К основному содержанию",
+    "navLabel": "Разделы страницы",
+    "languages": "Язык сайта",
+    "nav": [
+      "Главная",
+      "Образование",
+      "Предметы",
+      "Интересы",
+      "Проекты",
+      "Планы",
+      "Контакт"
+    ],
+    "kicker": "ЛИЧНОЕ ПОРТФОЛИО · АЛМАТЫ",
+    "first": "Кайрат",
+    "last": "Даниярбеков",
+    "intro": "Я учусь в КБТУ, рисую по воображению и люблю находить пограничные случаи, которые помогают сделать программу лучше.",
+    "cta": "Смотреть проекты",
+    "artLabel": "РИС. 01 / ИССЛЕДОВАНИЕ ФОРМЫ",
+    "artAlt": "Абстрактный линейный эскиз из нескольких геометрических форм на фиолетовой сетке.",
+    "artNote": "Начать с эскиза. Проверить детали.",
+    "sectionKickers": [
+      "ОТПРАВНАЯ ТОЧКА",
+      "ЧТО Я ПРАКТИКУЮ",
+      "ВДАЛИ ОТ ЭКРАНА",
+      "УЧЕБНЫЕ ПРОЕКТЫ",
+      "СЛЕДУЮЩАЯ СТРАНИЦА",
+      "НА СВЯЗИ"
+    ],
+    "titles": [
+      "Образование",
+      "Учебные заметки",
+      "Вне занятий",
+      "Проекты",
+      "Чему хочу научиться дальше",
+      "Контакт"
+    ],
+    "schoolName": "Казахстанско-Британский технический университет",
+    "schoolNote": "Я учусь в КБТУ в Алматы. Мои учебные задания объединяют разработку ПО, программирование и информационные системы.",
+    "educationDetails": [
+      [
+        "Школа КБТУ",
+        "Школа информационных технологий и инженерии"
+      ],
+      [
+        "Специальность",
+        "Информационные системы"
+      ],
+      [
+        "Средняя школа",
+        "Частная школа «Престиж»"
+      ]
+    ],
+    "educationOmitted": "Публично не указано.",
+    "learning": [
+      [
+        "Python",
+        "Основы программирования и упражнения по объектно-ориентированному программированию."
+      ],
+      [
+        "Базы данных и SQL",
+        "Проектирование связанных таблиц и написание запросов для конкретных задач."
+      ],
+      [
+        "Программная инженерия",
+        "Критерии приёмки, тестирование граничных случаев и проверка изменений в коде."
+      ]
+    ],
+    "interests": [
+      [
+        "Рисование",
+        "Я научился рисовать сам. Мне нравится начинать с идеи и искать подходящие формы прямо в процессе."
+      ],
+      [
+        "Спорт",
+        "Я продолжаю заниматься спортом, раньше тренировался в боксе. Мне нравится работать над небольшими улучшениями по очереди."
+      ]
+    ],
+    "projects": [
+      [
+        "Family Budget Tracker",
+        "ТЕСТИРОВАНИЕ · АНАЛИТИКА · ИНТЕГРАЦИЯ",
+        "В команде я занимался тестированием, аналитикой и интеграцией. Один пример: проверить, что некорректная сумма отклоняется и не попадает в список расходов."
+      ],
+      [
+        "Smart Campus Room Checker",
+        "РЕВЬЮ КОДА",
+        "На ревью я заметил, что лимит бронирования был задан прямо в коде. Автор изменений вынес значение в общую константу и сообщил, что после исправления прошёл 91 тест."
+      ]
+    ],
+    "future": "Я хочу лучше тестировать программы и проектировать интерфейсы, в которых понятен следующий шаг. В ближайшем учебном проекте хочу посмотреть, как им пользуется другой человек, и доработать то, что вызвало затруднения.",
+    "contactText": "Для связи по учебным проектам можно использовать мой публичный профиль на GitHub.",
+    "contactCta": "Открыть профиль GitHub",
+    "privacy": "Приватность: на сайте нет формы связи, аналитики и кода отслеживания. У внешнего сервиса GitHub свои правила.",
+    "back": "Вернуться наверх",
+    "studentArtKicker": "Из моего скетчбука",
+    "studentArtTitle": "Рисунок Кайрата",
+    "details": {
+      "home": [
+        [
+          "О сайте",
+          "Это небольшое портфолио, а не полное резюме. Здесь я собрал примеры работ по информационным системам и свой рисунок. За технической частью можно сразу идти в «Проекты», а за рисунком — в «Интересы»."
+        ],
+        [
+          "Как пользоваться",
+          "У каждого раздела своя страница. Язык можно переключить в любом разделе и остаться на той же странице."
+        ]
+      ],
+      "education": [
+        [
+          "Что я изучаю",
+          "Информационные системы связывают программное обеспечение и людей, которые им пользуются. В учебных заданиях я разбираюсь в том, что должна делать система, а потом продумываю её данные, правила и интерфейс."
+        ],
+        [
+          "Моё образование",
+          "До КБТУ я учился в частной школе «Престиж». Сейчас я учусь в Школе информационных технологий и инженерии КБТУ по специальности «Информационные системы»."
+        ]
+      ],
+      "learning": [
+        [
+          "Python и тестирование",
+          "В заданиях по программированию я стараюсь отделять правила от интерфейса. Небольшую функцию обычно проще понять и проверить, чем такое же правило, спрятанное в длинном скрипте. Помимо обычных примеров, я проверяю граничные значения."
+        ],
+        [
+          "SQL и требования",
+          "При проектировании базы я сначала определяю, за что отвечает каждая таблица. Ключи и правила проверки помогают хранить данные в порядке. Фразу «форма отклоняет неверную сумму» можно превратить в тест с конкретным вводом и ожидаемым результатом."
+        ]
+      ],
+      "interests": [
+        [
+          "Рисование по воображению",
+          "Я научился рисовать сам. Часто начинаю с формы, а не с готового плана, и смотрю, каким получится рисунок. В этой работе я соединил человеческое лицо с формой насекомого. На жёлтом фоне силуэт хорошо виден, даже там, где контуры намеренно неровные."
+        ],
+        [
+          "Спорт и бокс",
+          "Раньше я занимался боксом и продолжаю заниматься спортом. Мне нравится возвращаться к базовому движению и замечать, что стало получаться лучше. Такой подход полезен и с рисунком, и с кодом."
+        ]
+      ],
+      "projects": [
+        [
+          "Пример теста для семейного бюджета",
+          "Один из случаев, которым я занимался, — расход с неверной суммой. Система должна показать понятную ошибку и не сохранять операцию. Важно проверить оба результата: одного предупреждения недостаточно, если неправильная запись всё равно меняет бюджет."
+        ],
+        [
+          "Что изменилось после ревью",
+          "В Smart Campus я заметил, что код сообщения об ошибке повторял лимит бронирования вместо того, чтобы брать значение из общих правил. Я написал об этом в ревью. Автор внёс правку и сообщил, что весь набор из 91 теста прошёл. Это результат командного набора, а не число тестов, которые я написал."
+        ]
+      ],
+      "future": [
+        [
+          "Что хочу освоить дальше",
+          "Хочу увереннее вести небольшую функцию от требования до данных, тестов и интерфейса. Для начала я бы взял один сценарий и записал, что должно происходить при правильном вводе, отсутствии данных и значении за допустимой границей."
+        ],
+        [
+          "Как я бы улучшил этот сайт",
+          "Я бы попросил другого человека найти проект на телефоне и сменить язык, не уходя с этой страницы. Прежде чем добавлять новые эффекты, я бы посмотрел, какие пункты меню оказались непонятными."
+        ]
+      ],
+      "contact": [
+        [
+          "Где посмотреть работу",
+          "На GitHub можно посмотреть мои открытые учебные проекты и комментарии к коду. Этот сайт не просит персональные данные и не принимает сообщения напрямую. Не публикуйте личные данные в открытых комментариях или задачах."
+        ],
+        [
+          "Конфиденциальность",
+          "В портфолио нет регистрации, формы обратной связи, аналитики или сохранения настроек. У GitHub и других сайтов свои правила обработки данных."
+        ]
+      ]
+    },
+    "artPrevious": "Предыдущий рисунок",
+    "artNext": "Следующий рисунок",
+    "studentArtWorks": [
+      [
+        "Существо на жёлтом",
+        "Вымышленное существо на жёлтом фоне.",
+        "Существо, похожее на насекомое, с человеческим лицом на жёлтом фоне.",
+        "Тёмные лапки расходятся почти симметрично, но неровные линии делают силуэт живым. Спокойное человеческое лицо меняет первое впечатление: сначала видишь насекомое, а потом замечаешь, что оно будто смотрит в ответ."
+      ],
+      [
+        "Фигура в красном",
+        "Светлое лицо и тёмно-красные формы на чёрном фоне.",
+        "Сюрреалистическая фигура с бледным лицом, красным телом и угловатыми руками.",
+        "Светлый лоб резко выделяется на чёрном фоне, поэтому взгляд сразу цепляется за глаза. Красные складки ниже написаны свободнее. Лицо кажется неподвижным, а форма под ним словно меняется."
+      ],
+      [
+        "Крылатая фигура",
+        "Золотистые блики и несколько слоёв перьев на белом фоне.",
+        "Одноглазая крылатая фигура с золотым кольцом и тёмными перьями на белом фоне.",
+        "Правое крыло раскрывается в сторону, а длинные перья ведут взгляд вниз. Белый фон оставляет пространство в обоих направлениях. Тёплое золото возле глаза контрастирует с тёмными холодными перьями."
+      ],
+      [
+        "Неоновый портрет",
+        "Яркие полосы цвета проходят через лицо на чёрном фоне.",
+        "Бледное лицо с тёмными волосами пересекают бирюзовые, фиолетовые, оранжевые и зелёные пятна.",
+        "Даже там, где цвет пересекает лицо, бледные щёки и тёмные волосы сохраняют узнаваемый силуэт портрета. Над головой пятна расплываются, а под подбородком собираются в яркую полосу. Зелёный оттенок на плече повторяет свечение в центре."
+      ]
+    ]
+  },
+  "kk": {
+    "name": "Kairat Daniyarbekov",
+    "brand": "ДАЛА ЖАЗБАЛАРЫ",
+    "edition": "ПОРТФОЛИО / 01",
+    "description": "Алматыдағы ҚБТУ студенті Kairat Daniyarbekov-тің бағдарламаны тестілеу мен сурет салуға арналған жеке портфолиосы.",
+    "skip": "Негізгі мазмұнға өту",
+    "navLabel": "Бет бөлімдері",
+    "languages": "Сайт тілі",
+    "nav": [
+      "Басты бет",
+      "Білім",
+      "Оқу",
+      "Қызығушылықтар",
+      "Жобалар",
+      "Жоспар",
+      "Байланыс"
+    ],
+    "kicker": "ЖЕКЕ ПОРТФОЛИО · АЛМАТЫ",
+    "first": "Kairat",
+    "last": "Daniyarbekov",
+    "intro": "Мен ҚБТУ-да оқимын, ойдан сурет саламын және бағдарламаны жақсартуға көмектесетін шектік жағдайларды іздегенді ұнатамын.",
+    "cta": "Жобаларды көру",
+    "artLabel": "СУРЕТ 01 / ПІШІН ЗЕРТТЕУ",
+    "artAlt": "Күлгін тордың үстіне салынған бірнеше геометриялық пішіннен тұратын абстрактілі сызба.",
+    "artNote": "Нобайдан бастау. Бөлшектерін тексеру.",
+    "sectionKickers": [
+      "БАСТАУ НҮКТЕСІ",
+      "НЕМЕН АЙНАЛЫСАМЫН",
+      "ЭКРАННАН ТЫС",
+      "ОҚУ ЖОБАЛАРЫ",
+      "КЕЛЕСІ БЕТ",
+      "ХАБАРЛАСУ"
+    ],
+    "titles": [
+      "Білім",
+      "Оқу жазбалары",
+      "Сабақтан тыс",
+      "Жобалар",
+      "Келесіде нені үйренгім келеді",
+      "Байланыс"
+    ],
+    "schoolName": "Қазақстан-Британ техникалық университеті",
+    "schoolNote": "Мен Алматыдағы ҚБТУ-да оқимын. Оқу тапсырмаларым бағдарламалық инженерияны, бағдарламалауды және ақпараттық жүйелерді қамтиды.",
+    "educationDetails": [
+      [
+        "ҚБТУ мектебі",
+        "Ақпараттық технологиялар және инженерия мектебі"
+      ],
+      [
+        "Мамандық",
+        "Ақпараттық жүйелер"
+      ],
+      [
+        "Орта мектеп",
+        "«Престиж» жеке мектебі"
+      ]
+    ],
+    "educationOmitted": "Жария көрсетілмеген.",
+    "learning": [
+      [
+        "Python",
+        "Бағдарламалау негіздері және объектіге бағытталған бағдарламалау жаттығулары."
+      ],
+      [
+        "Дерекқорлар және SQL",
+        "Өзара байланысқан кестелерді құру және нақты сұрақтарға жауап беретін сұраныстар жазу."
+      ],
+      [
+        "Бағдарламалық инженерия",
+        "Қабылдау критерийлерін жазу, шектік жағдайларды тестілеу және кодтағы өзгерістерді қарау."
+      ]
+    ],
+    "interests": [
+      [
+        "Сурет салу",
+        "Сурет салуды өз бетімше үйрендім. Идеядан бастап, оның пішінін жұмыс барысында тапқанды ұнатамын."
+      ],
+      [
+        "Спорт",
+        "Мен спортпен айналысамын, бұрын бокспен шұғылдандым. Әр жолы бір дағдыны аздап жақсартқан ұнайды."
+      ]
+    ],
+    "projects": [
+      [
+        "Family Budget Tracker",
+        "ТЕСТІЛЕУ · ТАЛДАУ · БІРІКТІРУ",
+        "Топтағы рөлім тестілеу, талдау және біріктіру болды. Мысалы, қате сома шығыс ретінде жазылмай, жүйе оны қабылдамауы керек екенін тексеру."
+      ],
+      [
+        "Smart Campus Room Checker",
+        "КОДТЫ ШОЛУ",
+        "Кодты шолу кезінде брондау шегі кодта тікелей жазылғанын байқадым. Өзгеріс авторы ортақ тұрақты мәнді қолданды және түзетуден кейін 91 тест өткенін хабарлады."
+      ]
+    ],
+    "future": "Бағдарламаны жақсырақ тестілеп, келесі қадамы түсінікті интерфейстер жасауды үйренгім келеді. Шағын оқу жобасының бірін басқа адамның қалай пайдаланатынын көріп, қиындық туғызған жерлерін жақсартқым келеді.",
+    "contactText": "Оқу жобалары бойынша менің ашық GitHub профилім арқылы байланысуға болады.",
+    "contactCta": "GitHub профилін ашу",
+    "privacy": "Құпиялық: бұл сайтта байланыс нысаны, аналитика немесе бақылау коды жоқ. GitHub — өз ережелері бар сыртқы сервис.",
+    "back": "Жоғарыға қайту",
+    "studentArtKicker": "Менің нобай дәптерімнен",
+    "studentArtTitle": "Қайраттың суреті",
+    "details": {
+      "home": [
+        [
+          "Сайт туралы",
+          "Бұл толық түйіндеме емес, шағын портфолио. Мұнда ақпараттық жүйелер бойынша оқу жұмыстарының үлгілерін және өз суретімді жинадым. Техникалық жұмыстарды «Жобалардан», ал суретті «Қызығушылықтардан» көре аласыз."
+        ],
+        [
+          "Сайтты қалай қарауға болады",
+          "Әр бөлімнің жеке беті бар. Тілді кез келген бетте ауыстырып, сол бөлімде қала аласыз."
+        ]
+      ],
+      "education": [
+        [
+          "Не оқып жүрмін",
+          "Ақпараттық жүйелер бағдарламалық жасақтама мен оны қолданатын адамдарды байланыстырады. Оқу тапсырмаларында алдымен жүйе не істеуі керегін анықтаймын, содан кейін оның деректерін, ережелерін және интерфейсін қарастырамын."
+        ],
+        [
+          "Менің білімім",
+          "ҚБТУ-ға дейін «Престиж» жеке мектебінде оқыдым. Қазір ҚБТУ-дың Ақпараттық технологиялар және инженерия мектебінде «Ақпараттық жүйелер» мамандығы бойынша білім алып жүрмін."
+        ]
+      ],
+      "learning": [
+        [
+          "Python және тестілеу",
+          "Бағдарламалау тапсырмаларында жүйе ережелерін интерфейстен бөлуге тырысамын. Шағын функцияны түсіну және тексеру сол ережені ұзақ сценарийден іздегеннен оңайырақ. Кәдімгі мысалдармен қатар, шектік мәндерді де тексеремін."
+        ],
+        [
+          "SQL және талаптар",
+          "Дерекқорды жобалағанда алдымен әр кестенің не үшін керек екенін анықтаймын. Кілттер мен тексеру ережелері жазбаларды бірізді сақтауға көмектеседі. «Форма қате соманы қабылдамайды» деген талаптан нақты енгізу мәні мен күтілетін нәтижесі бар тест құруға болады."
+        ]
+      ],
+      "interests": [
+        [
+          "Қиялдан сурет салу",
+          "Сурет салуды өз бетімше үйрендім. Көбіне дайын жоспардан емес, пішіннен бастаймын. Бұл суретте адам жүзі мен жәндік пішінін біріктірдім. Сары фонда сұлба анық көрінеді."
+        ],
+        [
+          "Спорт және бокс",
+          "Бұрын бокспен шұғылдандым, қазір де спортпен айналысамын. Негізгі қимылды қайталап, қай тұсы жақсарғанын байқаған ұнайды. Осы тәсілді суретке де, кодқа да қолдануға болады."
+        ]
+      ],
+      "projects": [
+        [
+          "Отбасы бюджетіне арналған тест",
+          "Мен қарастырған жағдайлардың бірі — сомасы қате енгізілген шығыс. Жүйе түсінікті қате хабарын көрсетіп, операцияны сақтамауы керек. Екі нәтижені де тексеру маңызды: қате жазба бюджетке әсер етсе, ескертудің өзі жеткіліксіз."
+        ],
+        [
+          "Кодты шолудан кейінгі өзгеріс",
+          "Smart Campus жобасында қате хабарын жасайтын код брондау шегін ортақ ережеден алмай, бөлек қайталап тұрғанын байқадым. Мұны кодты шолу кезінде жаздым. Жоба авторы түзетуді енгізіп, 91 тест өткенін хабарлады. Бұл — команданың тест жинағының нәтижесі."
+        ]
+      ],
+      "future": [
+        [
+          "Келесі оқу мақсатым",
+          "Шағын функцияны талаптан бастап, деректерге, тестілеуге және интерфейске дейін жеткізуді жақсырақ меңгергім келеді. Алдымен бір сценарий алып, дерек дұрыс енгізілсе, берілмесе немесе рұқсат етілген шектен шықса, не болатынын жазар едім."
+        ],
+        [
+          "Сайтты қалай жақсартар едім",
+          "Басқа адамнан телефон арқылы жоба бетін тауып, сол беттен шықпай тілді ауыстыруын сұрар едім. Жаңа әсерлер қоспас бұрын, мәзірдегі қай атаудың түсініксіз болғанын анықтар едім."
+        ]
+      ],
+      "contact": [
+        [
+          "Жұмыстарымды қайдан көруге болады",
+          "GitHub-та ашық оқу жобаларым мен кодқа жазған пікірлерім бар. Бұл сайт жеке мәлімет сұрамайды және хабарламаларды тікелей қабылдамайды. Ашық пікірлер мен тапсырмаларда жеке мәлімет жарияламаңыз."
+        ],
+        [
+          "Құпиялылық",
+          "Портфолиода тіркелгі, байланыс формасы немесе аналитика жоқ, баптаулар да сақталмайды. GitHub сияқты сыртқы сервистердің өз құпиялылық ережелері бар."
+        ]
+      ]
+    },
+    "artPrevious": "Алдыңғы сурет",
+    "artNext": "Келесі сурет",
+    "studentArtWorks": [
+      [
+        "Сары фондағы жәндік",
+        "Сары фондағы қиялдан туған кейіпкер.",
+        "Сары фонда адамның жүзіне ұқсас беті бар жәндік тәрізді кейіпкер.",
+        "Қара аяқтар екі жаққа шамамен бірдей таралады, бірақ кедір-бұдыр сызықтар бейнені жанды етіп көрсетеді. Сабырлы адам жүзі алғашқы әсерді өзгертеді: әуелі жәндік сияқты көрінген бейне бір сәтте өзіңе қарап тұрғандай болады."
+      ],
+      [
+        "Қызыл түсті бейне",
+        "Қара фондағы ақшыл жүз бен қою қызыл пішіндер.",
+        "Қара фонда ақшыл жүзі, қызыл денесі және иілген қолдары бар қиялдағы бейне.",
+        "Ақшыл маңдай қара фонда бірден көзге түседі, сондықтан назар алдымен көздерге ауады. Төмендегі қызыл қатпарлардың шеті анық емес. Жүз қимылсыз көрінсе, астындағы пішін өзгеріп жатқандай әсер береді."
+      ],
+      [
+        "Қанатты бейне",
+        "Ақ фондағы алтын түсті жарық пен қабаттасқан қауырсындар.",
+        "Ақ фонда алтын сақинасы мен қоңыр қауырсындары бар бір көзді қанатты бейне.",
+        "Оң жақ қанат жанға қарай жайылады, ал ұзын қауырсындар көзді төмен жетелейді. Ақ фон екі бағытты да ашық қалдырады. Көздің айналасындағы жылы алтын реңк күңгірт, салқын қауырсындарға қарама-қарсы көрінеді."
+      ],
+      [
+        "Неонды портрет",
+        "Қара фондағы жүзді ашық түсті жолақтар кесіп өтеді.",
+        "Қара шашты ақшыл жүзді көгілдір, күлгін, қызғылт сары және жасыл түстер бөліп тұр.",
+        "Түс бет әлпетін бөліп өтсе де, ақшыл бет пен қара шаш портрет пішінін сақтайды. Бастың үстінде түсті дақтар жайылады, ал иектің астында жарқын жолаққа жиналады. Иықтағы жасыл реңк ортадағы жарқылды қайталайды."
+      ]
+    ]
+  },
+  "de": {
+    "name": "Kairat Daniyarbekov",
+    "brand": "FIELD NOTES",
+    "edition": "PORTFOLIO / 01",
+    "description": "Das persönliche Portfolio von Kairat Daniyarbekov, einem KBTU-Studenten in Almaty mit Interesse an Softwaretests und Zeichnen.",
+    "skip": "Zum Inhalt springen",
+    "navLabel": "Seitenübersicht",
+    "languages": "Sprache der Website",
+    "nav": [
+      "Start",
+      "Ausbildung",
+      "Lernen",
+      "Interessen",
+      "Projekte",
+      "Ausblick",
+      "Kontakt"
+    ],
+    "kicker": "PERSÖNLICHES PORTFOLIO · ALMATY",
+    "first": "Kairat",
+    "last": "Daniyarbekov",
+    "intro": "Ich studiere an der KBTU, zeichne aus der Vorstellung und suche gern nach Grenzfällen, an denen sich Software verbessern lässt.",
+    "cta": "Projekte ansehen",
+    "artLabel": "ABB. 01 / FORMSTUDIE",
+    "artAlt": "Abstrakte Strichzeichnung mit übereinanderliegenden geometrischen Formen auf violettem Raster.",
+    "artNote": "Mit einer Skizze anfangen. Dann die Details prüfen.",
+    "sectionKickers": [
+      "MEIN AUSGANGSPUNKT",
+      "WAS ICH ÜBE",
+      "ABSEITS DES BILDSCHIRMS",
+      "AUSGEWÄHLTE STUDIENPROJEKTE",
+      "DIE NÄCHSTE SEITE",
+      "KONTAKT AUFNEHMEN"
+    ],
+    "titles": [
+      "Ausbildung",
+      "Notizen zum Lernen",
+      "Außerhalb der Vorlesungen",
+      "Projekte",
+      "Was ich als Nächstes lernen möchte",
+      "Kontakt"
+    ],
+    "schoolName": "Kasachisch-Britische Technische Universität",
+    "schoolNote": "Ich studiere an der KBTU in Almaty. In meinem Studium kommen Softwareentwicklung, Programmierung und Informationssysteme zusammen.",
+    "educationDetails": [
+      [
+        "Fakultät an der KBTU",
+        "School of Information Technology and Engineering"
+      ],
+      [
+        "Studiengang",
+        "Informationssysteme"
+      ],
+      [
+        "Frühere Schule",
+        "Privatschule Prestige"
+      ]
+    ],
+    "educationOmitted": "Nicht öffentlich angegeben.",
+    "learning": [
+      [
+        "Python",
+        "Grundlagen der Programmierung und Übungen zur Objektorientierung."
+      ],
+      [
+        "Datenbanken und SQL",
+        "Relationale Tabellen entwerfen und Abfragen schreiben, die konkrete Fragen beantworten."
+      ],
+      [
+        "Software Engineering",
+        "Akzeptanzkriterien formulieren, Grenzfälle testen und Änderungen im Code prüfen."
+      ]
+    ],
+    "interests": [
+      [
+        "Zeichnen",
+        "Ich habe mir das Zeichnen selbst beigebracht. Oft beginne ich mit einer Idee und finde die passenden Formen erst beim Zeichnen."
+      ],
+      [
+        "Sport",
+        "Ich bin gern in Bewegung und habe Boxtraining gemacht. Mir gefällt es, Schritt für Schritt an einer kleinen Verbesserung zu arbeiten."
+      ]
+    ],
+    "projects": [
+      [
+        "Family Budget Tracker",
+        "TESTEN · ANALYSE · INTEGRATION",
+        "Im Team lag mein Schwerpunkt auf Tests, Analyse und Integration. Ich habe zum Beispiel geprüft, ob ein ungültiger Betrag abgewiesen wird, statt als fehlerhafte Ausgabe gespeichert zu werden."
+      ],
+      [
+        "Smart Campus Room Checker",
+        "CODE-REVIEW IM TEAM",
+        "Bei einem Code-Review habe ich auf ein fest eingetragenes Buchungslimit hingewiesen. Daraufhin wurde der Wert durch eine gemeinsame Konstante ersetzt. Der Projektbetreuer meldete danach 91 erfolgreiche Tests."
+      ]
+    ],
+    "future": "Ich möchte Software besser testen und Oberflächen so gestalten, dass der nächste Schritt sofort verständlich ist. Als Nächstes möchte ich ein kleines Studienprojekt danach verbessern, wie eine andere Person es tatsächlich benutzt.",
+    "contactText": "Für Fragen zu Studienarbeiten oder einer möglichen Zusammenarbeit findet man mein öffentliches Profil auf GitHub.",
+    "contactCta": "GitHub-Profil öffnen",
+    "privacy": "Datenschutz: Dieses Portfolio enthält weder ein Kontaktformular noch Analyse- oder Tracking-Code. Für GitHub gelten eigene Datenschutzregeln.",
+    "back": "Nach oben",
+    "studentArtKicker": "Aus meinem Skizzenbuch",
+    "studentArtTitle": "Eine Zeichnung von Kairat",
+    "artPrevious": "Vorherige Zeichnung",
+    "artNext": "Nächste Zeichnung",
+    "details": {
+      "home": [
+        [
+          "Über diese Website",
+          "Hier sammle ich Beispiele aus meinem Studium der Informationssysteme und zeige eigene Zeichnungen. Unter Projekte stehen die technischen Arbeiten, unter Interessen die Bilder."
+        ],
+        [
+          "So findest du dich zurecht",
+          "Jeder Bereich hat eine eigene Seite. Beim Sprachwechsel bleibst du im selben Bereich."
+        ]
+      ],
+      "education": [
+        [
+          "Was ich studiere",
+          "Bei Informationssystemen geht es um Software und um die Menschen, die sie benutzen. Im Studium lerne ich, zunächst die Aufgabe eines Systems zu verstehen und dann die passenden Daten, Regeln und Oberflächen zu entwerfen."
+        ],
+        [
+          "Mein Bildungsweg",
+          "Vor der KBTU war ich an der Privatschule Prestige. An der Universität studiere ich Informationssysteme an der School of Information Technology and Engineering."
+        ]
+      ],
+      "learning": [
+        [
+          "Python und Tests",
+          "In Programmierübungen trenne ich die Regeln von der Oberfläche. Eine kleine Funktion lässt sich oft leichter verstehen und testen als dieselbe Regel in einem langen Skript. Dabei prüfe ich normale Eingaben ebenso wie Grenzfälle."
+        ],
+        [
+          "SQL und Anforderungen",
+          "Beim Entwerfen einer Datenbank kläre ich zuerst, wofür jede Tabelle steht. Schlüssel und Validierungsregeln helfen, die Daten konsistent zu halten. Anforderungen mache ich überprüfbar, indem ich das erwartete Ergebnis festhalte."
+        ]
+      ],
+      "interests": [
+        [
+          "Aus der Vorstellung zeichnen",
+          "Ich habe mir das Zeichnen selbst beigebracht und fange oft mit einer Form statt mit einem fertigen Plan an. Die vier Bilder unten zeigen, wie unterschiedlich ein Gesicht wirken kann, je nachdem, welche Farben und Formen es umgeben."
+        ],
+        [
+          "Sport und Boxen",
+          "Ich habe Boxtraining gemacht und bin weiterhin gern aktiv. Mir gefällt es, eine Grundbewegung zu wiederholen und zu merken, was besser klappt. Dieselbe Aufmerksamkeit hilft mir beim Überarbeiten einer Zeichnung oder beim Lesen von Code."
+        ]
+      ],
+      "projects": [
+        [
+          "Ein Testfall aus dem Budgetprojekt",
+          "Bei einem ungültigen Ausgabenbetrag sollte eine klare Fehlermeldung erscheinen und keine Buchung gespeichert werden. Beides ist wichtig: Eine Warnung allein reicht nicht, wenn der falsche Eintrag das Budget trotzdem verändert."
+        ],
+        [
+          "Eine Verbesserung aus dem Code-Review",
+          "Im Smart Campus Room Checker fiel mir auf, dass die Rückmeldung das Buchungslimit wiederholte, statt es aus der gemeinsamen Regel zu übernehmen. Ich habe das angesprochen. Nach der Änderung meldete der Projektbetreuer 91 erfolgreiche Tests in der Testsuite des Teams."
+        ]
+      ],
+      "future": [
+        [
+          "Was ich als Nächstes üben möchte",
+          "Ich möchte eine kleine Funktion von der Anforderung über die Daten und Tests bis zur Oberfläche verfolgen. Zuerst würde ich aufschreiben, was bei gültigen, fehlenden und knapp außerhalb der Grenzen liegenden Eingaben passieren soll."
+        ],
+        [
+          "Wie ich dieses Portfolio verbessern würde",
+          "Ich würde eine andere Person bitten, auf dem Handy ein Projekt zu finden und dort die Sprache zu wechseln. Bevor ich weitere Effekte hinzufüge, möchte ich wissen, welche Beschriftungen unklar sind."
+        ]
+      ],
+      "contact": [
+        [
+          "Wofür du mich kontaktieren kannst",
+          "Auf GitHub findest du meine öffentlichen Studienprojekte und Code-Reviews. Diese Website fragt keine persönlichen Daten ab und nimmt keine Nachrichten entgegen. Bitte poste keine privaten Angaben in öffentlichen Issues oder Kommentaren."
+        ],
+        [
+          "Datenschutz auf dieser Website",
+          "Das Portfolio selbst hat keine Konten, kein Kontaktformular und speichert keine Einstellungen. Externe Dienste haben eigene Datenschutzregeln."
+        ]
+      ]
+    },
+    "studentArtWorks": [
+      [
+        "Insektenartige Gestalt",
+        "Ein menschliches Gesicht sitzt zwischen Antennen, langen Beinen und zwei flügelartigen Formen. Die dunklen Umrisse heben sich deutlich vom gelben Hintergrund ab.",
+        "Insektenartige Gestalt mit menschlichem Gesicht vor Gelb.",
+        "Die dunklen Beine spreizen sich fast spiegelbildlich, doch ihre unregelmäßigen Kanten lassen die Gestalt lebendig wirken. Der ruhige Gesichtsausdruck verändert den ersten Eindruck: Erst sieht man ein Insekt, dann scheint es zurückzublicken."
+      ],
+      [
+        "Figur in Rot",
+        "Ein blasses Gesicht mit weit offenen Augen schwebt über einer roten Form. Schmale Linien führen von den Wangen nach unten durch die rote Fläche.",
+        "Blasses Gesicht über einer dunkelroten Form vor Schwarz.",
+        "Die helle Stirn hebt sich so deutlich vom Schwarz ab, dass der Blick sofort an den Augen hängen bleibt. Die roten Falten darunter sind weniger scharf umrissen. Das Gesicht wirkt unbewegt, während sich die Form darunter zu verändern scheint."
+      ],
+      [
+        "Geflügelte Gestalt",
+        "Ein einzelnes Auge und ein goldener Ring ziehen den Blick nach oben. Dunkle Federn fächern vom hellen Zentrum aus nach rechts und unten.",
+        "Einäugige Figur mit goldenem Ring und dunklen Federn auf Weiß.",
+        "Der rechte Flügel öffnet sich zur Seite, während lange Federn den Blick nach unten führen. Der weiße Raum lässt beiden Richtungen Platz. Das warme Gold um das Auge bildet einen Kontrast zu den kühleren, dunkleren Federn."
+      ],
+      [
+        "Neonporträt",
+        "Vor schwarzem Hintergrund rahmt dunkles Haar ein blasses Gesicht. Bänder aus Türkis, Violett, Orange und Grün ziehen sich von oben über Gesicht und Hals.",
+        "Blasses Gesicht mit farbigen Bändern vor Schwarz.",
+        "Die blassen Wangen und das dunkle Haar halten das Porträt zusammen, auch wo die Farbe das Gesicht unterbricht. Oberhalb des Kopfes breiten sich die Farben in unregelmäßigen Flecken aus; unter dem Kinn laufen sie zu einem hellen Streifen zusammen. Das Grün auf der Schulter greift das Leuchten in der Mitte auf."
+      ]
+    ]
+  }
+}

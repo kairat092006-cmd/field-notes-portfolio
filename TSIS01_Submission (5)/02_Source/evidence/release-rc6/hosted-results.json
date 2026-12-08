@@ -1,0 +1,39 @@
+{
+  "locales": [
+    {
+      "lang": "ru",
+      "path": "/ru/interests.html",
+      "readings": 4
+    },
+    {
+      "lang": "kk",
+      "path": "/kk/interests.html",
+      "readings": 4
+    },
+    {
+      "lang": "en",
+      "path": "/interests.html",
+      "readings": 4
+    },
+    {
+      "lang": "de",
+      "path": "/de/interests.html",
+      "readings": 4
+    }
+  ],
+  "sameSectionSwitch": "EN to DE visually verified",
+  "galleryPositions": [
+    1,
+    2,
+    3,
+    4,
+    3,
+    4
+  ],
+  "inputs": [
+    "Next",
+    "ArrowRight",
+    "Previous"
+  ],
+  "browser": "Chrome desktop"
+}
